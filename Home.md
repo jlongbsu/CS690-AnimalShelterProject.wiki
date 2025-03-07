@@ -41,10 +41,10 @@ Create a software that helps organize the animal shelter so they can help more a
   * [FR2: The user shall select an option to add a new animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/2)
   * [FR3: The user shall enter the new animal's information](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/3)
   * [FR4: A new animal's information shall include: type of animal, name of animal, personality, medical history, age, adoption status, date added to shelter](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/4)
-  * FR5: [The system shall store the animal's information in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/5)
+  * [FR5: The system shall store the animal's information in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/5)
   * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC2: Log pet vaccination details 
-  * [FR1: A user shall log-in (if not already logged in)]https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
   * [FR7: The user shall select an option to view an animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/7)
   * [FR8: The user shall select an option to edit the animal's vaccination details](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/8)
   * [FR9: The system shall store the animal's updated vaccination details in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/9)
