@@ -36,6 +36,11 @@ Create a software that helps organize the animal shelter so they can help more a
 
 # **Use Cases**
 
+* UC1: Log pet vaccination details
+* UC2: Provide medical history and behavioral information of animals
+* UC3: Provide lists of animals who are and are not ready for adoption
+* UC4: Schedule and track veterinary appointments for animals
+
 # **Constraints**
 
 The project must use dotnet version 8 and produce a console project as the user interface.
