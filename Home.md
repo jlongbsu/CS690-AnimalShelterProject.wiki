@@ -44,5 +44,3 @@ Create a software that helps organize the animal shelter so they can help more a
 # **Constraints**
 
 The project must use dotnet version 8 and produce a console project as the user interface.
-
-# **Prototype**
