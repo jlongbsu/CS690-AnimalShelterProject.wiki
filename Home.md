@@ -37,49 +37,49 @@ Create a software that helps organize the animal shelter so they can help more a
 # **Use Cases**
 
 * UC1: Add a new animal to the shelter
-  * FR1: A user shall log-in (if not already logged in)
-  * FR2: The user shall select an option to add a new animal
-  * FR3: The user shall enter the new animal's information
-  * FR4: A new animal's information shall include: type of animal, name of animal, personality, medical history, age, adoption status, date added to shelter
-  * FR5: The system shall store the animal's information in a persistent way
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR2: The user shall select an option to add a new animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/2)
+  * [FR3: The user shall enter the new animal's information](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/3)
+  * [FR4: A new animal's information shall include: type of animal, name of animal, personality, medical history, age, adoption status, date added to shelter](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/4)
+  * FR5: [The system shall store the animal's information in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/5)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC2: Log pet vaccination details 
-  * FR1: A user shall log-in (if not already logged in)
-  * FR7: The user shall select an option to view an animal
-  * FR8: The user shall select an option to edit the animal's vaccination details
-  * FR9: The system shall store the animal's updated vaccination details in a persistent way
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)]https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1
+  * [FR7: The user shall select an option to view an animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/7)
+  * [FR8: The user shall select an option to edit the animal's vaccination details](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/8)
+  * [FR9: The system shall store the animal's updated vaccination details in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/9)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC3: Provide medical history and behavioral information of animals
-  * FR1: A user shall log-in (if not already logged in)
-  * FR7: The user shall select an option to view an animal
-  * FR10: The system shall display the animal's information: its type, name, personality, medical history, age, any upcoming vet appointments, adoption status, date added to shelter
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR7: The user shall select an option to view an animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/7)
+  * [FR10: The system shall display the animal's information: its type, name, personality, medical history, age, any upcoming vet appointments, adoption status, date added to shelter](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/10)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC4: Provide lists of animals who are and are not ready for adoption
-  * FR1: A user shall log-in (if not already logged in)
-  * FR11: The user shall select an option to view animals either ready or not ready for adoption
-  * FR12: The system shall display a list of the animals by the selected adoption status
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR11: The user shall select an option to view animals either ready or not ready for adoption](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/11)
+  * [FR12: The system shall display a list of the animals by the selected adoption status](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/12)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC5: Schedule veterinary appointments for animals
-  * FR1: A user shall log-in (if not already logged in)
-  * FR13: The user shall select an option to make an appointment
-  * FR14: The user shall select an option of what type of appointment: vaccination or checkup
-  * FR15: The user shall enter the appointment information: date and time, location, vet name, animal
-  * FR16: The system shall store the appointment information in a persistent way
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR13: The user shall select an option to make an appointment](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/13)
+  * [FR14: The user shall select an option of what type of appointment: vaccination or checkup](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/14)
+  * [FR15: The user shall enter the appointment information: date and time, location, vet name, animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/15)
+  * [FR16: The system shall store the appointment information in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/16)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC6: Track veterinary appointments for animals
-  * FR1: A user shall log-in (if not already logged in)
-  * FR17: The user shall select an option to view upcoming appointments
-  * FR18: The system shall display a list of upcoming appointment dates and the animals they are for
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR17: The user shall select an option to view upcoming appointments](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/17)
+  * [FR18: The system shall display a list of upcoming appointment dates and the animals they are for](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/18)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 * UC7: Update an animal once they have been adopted
-  * FR1: A user shall log-in (if not already logged in)
-  * FR7: The user shall select an option to view an animal
-  * FR19: The user shall select an option to edit the animal's adoption status
-  * FR20: The user shall set the animal's status to adopted
-  * FR21: The user shall add contact information of the animal's new family
-  * FR22: The contact information shall include: name, phone number, email, address
-  * FR23: The system shall store the animal's updated adoption status and new family's contact information in a persistent way
-  * FR6: The user shall log out (if use of the system is completed)
+  * [FR1: A user shall log-in (if not already logged in)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/1)
+  * [FR7: The user shall select an option to view an animal](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/7)
+  * [FR19: The user shall select an option to edit the animal's adoption status](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/19)
+  * [FR20: The user shall set the animal's status to adopted](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/20)
+  * [FR21: The user shall add contact information of the animal's new family](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/21)
+  * [FR22: The contact information shall include: name, phone number, email, address](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/22)
+  * [FR23: The system shall store the animal's updated adoption status and new family's contact information in a persistent way](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/23)
+  * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
 
 # **Constraints**
 
