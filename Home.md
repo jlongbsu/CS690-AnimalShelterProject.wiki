@@ -32,7 +32,7 @@ Back home, Clara reflects on the shelter’s challenges. “We’re doing good w
 
 # **Business Requirement**
 
-Create a software that will provide an organized way of tracking animal shelter information, including medical history, appointments, and adoption status, so more animals find homes.
+Create a software that will provide an organized way of tracking animal shelter information, including medical history, vet appointments, and adoption status, so more animals find homes.
 
 # **Use Cases**
 
