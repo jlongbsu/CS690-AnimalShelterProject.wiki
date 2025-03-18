@@ -80,7 +80,7 @@ Create a software that helps organize the animal shelter so they can help more a
     * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
   * ### Nonfunctional Requirements
     * [NFR1: The system shall only allow access to authorized users by means of a log-in prompt at system start up](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/24)
-    * [NFR4: The system shall display search results within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/26)
+    * [NFR5: The system shall display search results within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/28)
 
 
 * ## UC5: Schedule veterinary appointments for animals
@@ -93,7 +93,7 @@ Create a software that helps organize the animal shelter so they can help more a
     * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
   * ### Nonfunctional Requirements
     * [NFR1: The system shall only allow access to authorized users by means of a log-in prompt at system start up](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/24)
-    * [NFR2: The system shall confirm a successful addition to the user within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/25)
+    * [NFR6: The system shall confirm a successful appointment addition to the user within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/29)
 
 
 * ## UC6: Track veterinary appointments for animals
@@ -104,7 +104,7 @@ Create a software that helps organize the animal shelter so they can help more a
     * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
   * ### Nonfunctional Requirements
     * [NFR1: The system shall only allow access to authorized users by means of a log-in prompt at system start up](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/24)
-    * [NFR4: The system shall display search results within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/26)
+    * [NFR7: The system shall display search results within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/30)
 
 
 
@@ -120,7 +120,7 @@ Create a software that helps organize the animal shelter so they can help more a
     * [FR6: The user shall log out (if use of the system is completed)](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/6)
   * ### Nonfunctional Requirements
     * [NFR1: The system shall only allow access to authorized users by means of a log-in prompt at system start up](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/24)
-    * [NFR3: The system shall confirm a successful update to the user within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/27)
+    * [NFR8: The system shall confirm a successful update to the user within 2 seconds](https://github.com/jlongbsu/CS690-AnimalShelterProject/issues/31)
 
 # **Constraints**
 
