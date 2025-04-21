@@ -30,7 +30,7 @@ The repository is protected so that you can not directly commit to main. The fol
 * Change directory into the solution folder with the following command:
   * `cd AnimalShelterProject`
 * Run `dotnet publish`
-* Feel free to create `animals.txt`, `appointments.txt`, and `vaccines.txt` and fill them with some data (optional)
+* Feel free to create `accounts.txt`, `adopted.txt`, `animals.txt`, `appointments.txt`, and `vaccines.txt` and fill them with some data (optional)
 * Create a zip file of the executables by running the following command:
   * `zip -r AnimalShelterProject.zip *`
 * Create a release in GitHub with a new version number and notes. Include the zip file
